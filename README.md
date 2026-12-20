@@ -1,6 +1,11 @@
-# Prediksi Hujan 30 Menit ke Depan
+# PREDIKSI HUJAN UNTUK HUTAN KAMPUS BERBASIS TENSORFLOW
 
 Aplikasi web (Streamlit) dan program pelatihan model untuk memprediksi apakah akan turun hujan dalam 30 menit ke depan di Hutan Kampus UNESA. Model berupa MLP (TensorFlow/Keras) dengan Random Oversampling. Masukan prediksi terkini berasal dari Open-Meteo.
+
+Project ini dikerjakan oleh :
+Renovaldy Arya Prameswara [23050874162]
+Akmal Muzhaffar [23050874159]
+Fatah Fauzian [23050974141]
 
 ## Isi proyek
 
