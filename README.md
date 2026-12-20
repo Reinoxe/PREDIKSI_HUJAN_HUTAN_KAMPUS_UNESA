@@ -127,20 +127,6 @@ Setelah selesai, jalankan web seperti di bagian *Menjalankan*.
 | Grafik atau tabel kosong di tab Data atau Model | Jalankan `data.py` dan `model.py` dulu. |
 | `streamlit` tidak dikenali | Lingkungan virtual belum aktif. Jalankan `.venv\Scripts\activate`, lalu gunakan `python -m streamlit run app.py`. |
 
-## Catatan untuk GitHub
-
-Disarankan membuat `.gitignore` berisi:
-
-```
-.venv/
-__pycache__/
-*.pyc
-daftar_file.txt
-HASIL MODEL/riwayat_prediksi_live.csv
-```
-
-GitHub menolak file di atas 100 MB. Periksa ukuran file CSV besar di `HASIL DATA/` sebelum mengunggah. Jika tidak ikut diunggah, orang lain dapat membuatnya ulang dengan menjalankan `data.py` dan `model.py`.
-
 ## Sumber data
 
 - Weather Underground: fitur cuaca historis (data latih).
