@@ -7,6 +7,10 @@ Project ini dikerjakan oleh :
 2. Akmal Muzhaffar [23050874159]
 3. Fatah Fauzian [23050974141]
 
+## Penting: model pretrained tidak disertakan
+
+Repositori ini hanya berisi kode dan dataset mentah. File hasil pelatihan (model TensorFlow, scaler, dan CSV hasil preprocessing) tidak diunggah karena ukurannya melebihi batas file GitHub
+
 ## Isi proyek
 
 ```
